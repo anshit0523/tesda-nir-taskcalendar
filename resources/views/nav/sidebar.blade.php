@@ -101,7 +101,7 @@
     </div>
 
     <!-- System Identifier Subtitle -->
-    <div class="sidebar-label px-4 py-2.5 bg-blue-950/60 border-b border-blue-900/60">
+    <div class="sidebar-label px-4 py-2.5 bg-[#0B2A5B] border-b border-[#0B2A5B]">
       <p class="text-[10px] uppercase tracking-wider text-blue-300 font-semibold">Administration Portal</p>
       <p class="text-[11px] text-white/90 truncate">Staff Task & Calendar Management System</p>
     </div>

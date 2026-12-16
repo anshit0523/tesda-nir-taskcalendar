@@ -144,6 +144,26 @@ Route::middleware('auth')->group(function () {
 
 });
 
+
+// Regional Director
+Route::prefix('regional-director')
+    ->name('regional-director.')
+    ->group(function () {
+        Route::get('/dashboard', function () {
+            return view('regional-director.dashboard');
+        })->name('dashboard');
+
+       // Calendar
+        Route::get('/calendar', function () {
+            return view('regional-director.calendar.index');
+        })->name('calendar.index');
+
+        Route::get('/tasks', function () {
+    return view('regional-director.tasks.index');
+})->name('tasks.index');
+
+    });
+
 /*
 |--------------------------------------------------------------------------
 | Default Application Route
