@@ -162,7 +162,136 @@ Route::prefix('regional-director')
     return view('regional-director.tasks.index');
 })->name('tasks.index');
 
+Route::get('/leave', function () {
+    return view('regional-director.leave.index');
+})->name('leave.index');
+
+Route::get('/notifications', function () {
+    return view('regional-director.notifications.index');
+})->name('notifications.index');
+
+Route::get('/reports', function () {
+    return view('regional-director.reports.index');
+})->name('reports.index');
+
+Route::get('/attendance', function () {
+    return view('regional-director.attendance.index');
+})->name('attendance.index');
+
+
     });
+
+ Route::prefix('hr')
+    ->name('hr.')
+    ->group(function () {
+
+        Route::get('/dashboard', function () {
+            return view('hr.dashboard');
+        })->name('dashboard');
+
+        Route::get('/personnel', function () {
+    return view('hr.personnel.index');
+})->name('personnel.index');
+
+Route::get('/attendance', function () {
+    return view('hr.attendance.index');
+})->name('attendance.index');
+
+Route::get('/leave', function () {
+    return view('hr.leave.index');
+})->name('leave.index');
+
+Route::get('/calendar', function () {
+    return view('hr.calendar.index');
+})->name('calendar.index');
+Route::get('/notifications', function () {
+    return view('hr.notifications.index');
+})->name('notifications.index');
+
+Route::get('/reports', function () {
+    return view('hr.reports.index');
+})->name('reports.index');
+    });
+
+
+
+
+Route::prefix('regular-staff')
+    ->name('regular-staff.')
+    ->group(function () {
+
+        // Dashboard
+        Route::get('/dashboard', function () {
+            return view('regular-staff.dashboard');
+        })->name('dashboard');
+
+        // My Tasks
+        Route::get('/tasks', function () {
+            return view('regular-staff.tasks.index');
+        })->name('tasks.index');
+
+        // Calendar
+        Route::get('/calendar', function () {
+            return view('regular-staff.calendar.index');
+        })->name('calendar.index');
+
+        // My Attendance
+        Route::get('/attendance', function () {
+            return view('regular-staff.attendance.index');
+        })->name('attendance.index');
+
+        // My Leave Requests
+        Route::get('/leave', function () {
+            return view('regular-staff.leave.index');
+        })->name('leave.index');
+
+        // My Notifications
+        Route::get('/notifications', function () {
+            return view('regular-staff.notifications.index');
+        })->name('notifications.index');
+
+        // My Profile
+        Route::get('/profile', function () {
+            return view('regular-staff.profile.index');
+        })->name('profile.index');
+
+    });
+
+
+Route::prefix('jo-staff')
+    ->name('jo-staff.')
+    ->group(function () {
+
+        Route::get('/dashboard', function () {
+            return view('jo-staff.dashboard');
+        })->name('dashboard');
+
+        Route::get('/tasks', function () {
+            return view('jo-staff.tasks.index');
+        })->name('tasks.index');
+
+        Route::get('/calendar', function () {
+            return view('jo-staff.calendar.index');
+        })->name('calendar.index');
+
+        Route::get('/attendance', function () {
+            return view('jo-staff.attendance.index');
+        })->name('attendance.index');
+
+        Route::get('/leave', function () {
+            return view('jo-staff.leave.index');
+        })->name('leave.index');
+
+        Route::get('/notifications', function () {
+            return view('jo-staff.notifications.index');
+        })->name('notifications.index');
+
+        Route::get('/profile', function () {
+            return view('jo-staff.profile.index');
+        })->name('profile.index');
+
+    });
+
 
 /*
 |--------------------------------------------------------------------------
